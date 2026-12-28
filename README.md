@@ -20,6 +20,7 @@ src/content/docs/
 ├── setup/              # Machine Setup — provisioning a box from scratch
 ├── howto/              # How-To — one task, start to finish
 ├── cheatsheets/        # Cheatsheets — dense command references
+├── lang/               # Languages
 └── meta/               # Meta — docs about this site
 ```
 
